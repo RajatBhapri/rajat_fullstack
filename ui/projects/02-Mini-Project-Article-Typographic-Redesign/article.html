@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-theme="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Project - Medium Style Article</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize/modern-normalize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Merriweather:wght@400;700&family=Source+Code+Pro:wght@400;600&display=swap"
+    />
+    <link rel="stylesheet" href="./article.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <header>
+        <p class="meta">Published in The Medium Blog</p>
+        <h1>Updating Our Rules — June 2023</h1>
+        <p class="meta">By Medium · 1 min read · Jun 28, 2023</p>
+        <button type="button" id="themeToggle">Toggle Theme</button>
+      </header>
+
+      <nav aria-label="Article navigation">
+        <ul>
+          <li><a href="#intro">Intro</a></li>
+          <li><a href="#changes">Changes</a></li>
+          <li><a href="#summary">Summary</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <article>
+          <section class="hero">
+            <div>
+              <h2>Rules evolve as the world evolves</h2>
+              <p class="hero-text">
+                A typography-focused redesign with hierarchy, rhythm, and clear
+                reading flow.
+              </p>
+            </div>
+          </section>
+
+          <section id="intro">
+            <p>
+              This month, we are updating our Rules. As the world evolves, so do
+              the ways in which people use Medium. To accommodate this, we
+              regularly assess our rules, and adjust them accordingly.
+            </p>
+
+            <p>
+              We believe that through helping people share their experiences and
+              viewpoints, we can foster greater levels of understanding,
+              education, and acceptance. We realize that, at various moments in
+              the larger cultural conversation, certain underrepresented groups
+              become targeted, and our rules need to quickly evolve in order to
+              maintain our mission of moving conversation forward.
+            </p>
+
+            <blockquote>
+              Good editorial typography should support the content quietly,
+              making long-form reading easier and more comfortable.
+            </blockquote>
+          </section>
+
+          <section id="changes">
+            <h2>What Changed</h2>
+
+            <p>
+              New changes to our rules include expanding and improving the
+              language around how we define hateful conflict to include slurs,
+              deadnaming, and intentional misgendering.
+            </p>
+
+            <p>
+              Additionally, please note that accounts who plagiarize or commit
+              copyright infringement will not be warned, and are not eligible
+              for appeal. Please only post content to Medium which you own or
+              have clear permission to use.
+            </p>
+
+            <p>
+              We also did some general editing clean up, and removed redundant
+              sections to make the rules page cleaner and easier to read.
+            </p>
+          </section>
+
+          <section id="summary">
+            <h2>Code Example</h2>
+
+            <pre><code>article p {
+  max-width: 65ch;
+  line-height: 1.7;
+}
+
+article p:first-of-type::first-letter {
+  font-size: 3rem;
+  float: left;
+}</code></pre>
+
+            <h3>Key Reading Notes</h3>
+            <ul>
+              <li>Readable line length improves scanning</li>
+              <li>Clear heading hierarchy improves structure</li>
+              <li>Drop caps create editorial emphasis</li>
+              <li>Code blocks need spacing and overflow handling</li>
+            </ul>
+          </section>
+        </article>
+      </main>
+
+      <aside>
+        <h2>Notes</h2>
+        <p>
+          This sidebar is kept minimal because the main focus of this mini
+          project is typography, not extra layout complexity.
+        </p>
+      </aside>
+
+      <footer>
+        <p>Mini Project Footer</p>
+      </footer>
+    </div>
+
+    <script src="./article.js"></script>
+  </body>
+</html>

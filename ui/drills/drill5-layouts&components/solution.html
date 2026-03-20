@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layout Drills</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Layout Practice</h1>
+    </header>
+
+    <nav class="top-navigation" aria-label="Primary navigation">
+      <button type="button" id="menuToggle" class="menu-toggle">Menu</button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#article-layout">Article</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#magazine">Magazine</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <ol>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Layouts</a></li>
+        <li aria-current="page">Practice</li>
+      </ol>
+    </nav>
+
+    <main class="site-main">
+      <aside class="sidebar-nav" id="sidebarNav">
+        <button type="button" id="sidebarToggle" class="menu-toggle">
+          Toggle Sidebar
+        </button>
+        <ul>
+          <li><a href="#hero-layout">Hero</a></li>
+          <li><a href="#feature-grid">Features</a></li>
+          <li><a href="#footer-layout">Footer</a></li>
+        </ul>
+      </aside>
+
+      <section id="hero-layout" class="section">
+        <div class="card card--elevated hero-card">
+          <h2>Reusable Hero Section</h2>
+          <p>This hero uses the card pattern and spacing system together.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card-grid">
+          <article class="card card--elevated">
+            <h2>Elevated Card</h2>
+            <p>Shadow variation.</p>
+          </article>
+
+          <article class="card card--outlined">
+            <h2>Outlined Card</h2>
+            <p>This one has a stronger accent border.</p>
+          </article>
+
+          <article class="card card--compact">
+            <h2>Compact Card</h2>
+            <p>Reduced spacing variation.</p>
+          </article>
+
+          <article class="card">
+            <h2>Longer Card</h2>
+            <p>
+              This card has more content to test how the grid behaves with
+              different content lengths.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="article-layout" class="section">
+        <article class="article-layout">
+          <h2>Medium-style Article</h2>
+          <p>
+            This article uses an optimal reading width and clear spacing for
+            long-form content.
+          </p>
+          <p>
+            The line length is limited so reading feels comfortable and not too
+            wide.
+          </p>
+        </article>
+      </section>
+
+      <section id="dashboard" class="section dashboard-layout">
+        <aside class="dashboard-sidebar card">
+          <h2>Dashboard Sidebar</h2>
+          <p>Navigation and filters</p>
+        </aside>
+
+        <div class="dashboard-main card">
+          <h2>Main Dashboard Content</h2>
+          <p>Charts, summaries, and metrics go here.</p>
+        </div>
+      </section>
+
+      <section id="magazine" class="section magazine-layout">
+        <article class="card">
+          <h2>Lead Story</h2>
+          <p>Wide feature content.</p>
+        </article>
+
+        <article class="card">
+          <h2>Side Story</h2>
+          <p>Smaller content block.</p>
+        </article>
+
+        <article class="card">
+          <h2>Another Story</h2>
+          <p>Additional mixed-width article.</p>
+        </article>
+      </section>
+
+      <section id="feature-grid" class="section">
+        <div class="card-grid">
+          <article class="card">
+            <h3>Feature One</h3>
+            <p>Built from the same reusable card system.</p>
+          </article>
+          <article class="card">
+            <h3>Feature Two</h3>
+            <p>Spacing stays consistent across sections.</p>
+          </article>
+          <article class="card">
+            <h3>Feature Three</h3>
+            <p>Layout is responsive through auto-fit grid columns.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer-layout" class="site-footer">
+      <div class="footer-grid">
+        <div class="card card--compact">
+          <h3>About</h3>
+          <p>Footer content uses the same component system.</p>
+        </div>
+        <div class="card card--compact">
+          <h3>Links</h3>
+          <p>Reusable patterns reduce inconsistency.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

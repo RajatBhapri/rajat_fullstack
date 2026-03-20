@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" data-theme="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML & CSS Foundations</title>
+    <link
+  rel="preconnect"
+  href="https://fonts.googleapis.com"
+/>
+<link
+  rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin
+/>
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Merriweather:wght@400;700&family=Source+Code+Pro:wght@400;600&display=swap"
+/>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <header>
+        <h1>My Practice Page</h1>
+        <button type="button" id="themeToggle">Toggle Theme</button>
+      </header>
+
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#article">Article</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#books">Books</a></li>
+          <li><a href="#table">Table</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <section id="typography-webfonts">
+  <h2>Google Fonts and Variable Weight</h2>
+
+  <label for="weightSlider">Adjust sample paragraph weight:</label>
+  <input
+    type="range"
+    id="weightSlider"
+    min="400"
+    max="800"
+    step="100"
+    value="400"
+  />
+
+  <p id="weightValue">Current weight: 400</p>
+
+  <p class="sample-text" id="sampleText">
+    This paragraph uses Inter from Google Fonts and changes weight with the
+    slider.
+  </p>
+</section>
+        <section id="typography-system">
+  <h2>System Font Stacks</h2>
+
+  <p class="weight-400">Weight 400 — This is regular body text.</p>
+  <p class="weight-600">Weight 600 — This is semi-bold body text.</p>
+  <p class="weight-800">Weight 800 — This is extra-bold body text.</p>
+
+  <h3>Inline Code Example</h3>
+  <p>Use <code>clamp()</code> for fluid typography.</p>
+
+  <h3>Code Block Example</h3>
+  <pre><code>body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+}</code></pre>
+</section>
+        <section class="hero">
+          <div>
+            <h2>Hero Section</h2>
+            <p>This block uses vh and fluid text.</p>
+          </div>
+        </section>
+
+        <article id="article">
+          <section id="local-font">
+  <h2>Local Font with @font-face</h2>
+  <p>
+    These headings now use Geist as a local font, with serif fallbacks if the
+    font file is missing.
+  </p>
+</section>
+
+<section id="hierarchy">
+  <h2>Hierarchy and Rhythm</h2>
+  <p>
+    This first paragraph shows a drop cap. Good typography uses readable
+    line-length, balanced spacing, and clear heading levels.
+  </p>
+  <h3>Subheading Level 3</h3>
+  <p>Body text should feel comfortable to read and well-spaced.</p>
+  <h4>Subheading Level 4</h4>
+  <p>Lower heading levels should still look distinct, but less dominant.</p>
+</section>
+
+<section id="code-and-quotes">
+  <h2>Code Blocks and Emphasis</h2>
+
+  <pre><code>h1, h2, h3 {
+  font-family: "Geist", Georgia, "Times New Roman", serif;
+}</code></pre>
+
+  <blockquote>
+    Good typography is not only about font choice. It is also about rhythm,
+    spacing, contrast, and readability.
+  </blockquote>
+</section>
+          <h2>Semantic HTML</h2>
+
+          <img
+            src="https://picsum.photos/800/400"
+            alt="Wide placeholder image for article layout practice"
+          />
+
+          <p>
+            This page uses semantic HTML, CSS variables, responsive units, and
+            Grid.
+          </p>
+
+          <h3 id="movies">Movies</h3>
+          <ol>
+            <li>Inception</li>
+            <li>Interstellar</li>
+            <li>The Dark Knight</li>
+          </ol>
+
+          <h3 id="books">Books</h3>
+          <ul>
+            <li>Clean Code</li>
+            <li>Atomic Habits</li>
+            <li>Deep Work</li>
+          </ul>
+
+          <h3 id="table">Languages Table</h3>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Language</th>
+                <th scope="col">Type</th>
+                <th scope="col">Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">JavaScript</th>
+                <td>Web</td>
+                <td>1995</td>
+              </tr>
+              <tr>
+                <th scope="row">Python</th>
+                <td>General</td>
+                <td>1991</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </main>
+
+      <aside>
+        <h2>Aside</h2>
+        <p>This is supporting content.</p>
+      </aside>
+
+      <footer>
+        <p>Footer section</p>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
